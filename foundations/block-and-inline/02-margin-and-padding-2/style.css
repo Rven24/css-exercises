@@ -18,3 +18,28 @@ body {
 button {
   background: white;
 }
+
+.card {
+    padding: 8px;
+}
+
+.title {
+    font-size: 16px;
+    padding: 6px;
+}
+
+.content {
+    padding: 6px;
+    margin-bottom: 12px;
+}
+
+.button-container {
+    text-align: center;
+    padding: 8px;
+}
+
+button {
+  display: block;
+  margin: 0 auto;
+  padding: 8px 24px;
+}
